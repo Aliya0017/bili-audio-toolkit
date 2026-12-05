@@ -1,0 +1,2 @@
+# 只依赖 yt-dlp；tkinter 是 Python 自带的，ffmpeg 是系统程序（仅 mp3 需要）
+yt-dlp>=2024.1.1

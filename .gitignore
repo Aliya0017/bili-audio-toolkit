@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 下载产物
+bilibili_audio/
+*.m4a
+*.mp3
+*.flac
+*.part
+*.ytdl
+
+# 改名日志
+rename_*.csv
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
